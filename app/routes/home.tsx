@@ -3,8 +3,8 @@ import { Welcome } from "../welcome/welcome";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "New React Router App" },
-    { name: "description", content: "Welcome to React Router!" },
+    { title: "Infinite Horizontal Marquee" },
+    { name: "description", content: "Infinite Marquee Animation Using GSAP!" },
   ];
 }
 
